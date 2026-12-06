@@ -2,7 +2,7 @@
 
 ![Overlay widget - clock, CPU bar and audio spectrum](img/overlay-widget.png)
 
-https://github.com/RadimSvatek/c_command-dist/releases/download/v0.1/c_command_demo.mp4
+<video src="https://github.com/RadimSvatek/c_command-dist/releases/download/v0.1/c_command_demo.mp4" controls muted playsinline width="720"></video>
 
 **c_command** is a modular overlay chassis for Windows - a small kernel
 plus independent packages (zip modules) that each add their own data
