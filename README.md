@@ -22,7 +22,6 @@ needed.
 - **Audio** - WASAPI loopback spectrum analyser (12 engines incl.
   Winamp-style, CAVA, RTA 1/3-octave, mel, peak-hold) and media info
 - **RGB** - OpenRGB aura channels driven by props
-- **Voice / remote** - voice commands and remote PC data over LAN
 
 Release artifacts only (installers + packages). No source code here -
 sources live in a private repository. Updates and packages are served
