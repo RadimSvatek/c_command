@@ -1,4 +1,4 @@
-# c_command - distribution
+# c_command
 
 ![Overlay widget - clock, CPU bar and audio spectrum](img/overlay-widget.png)
 
@@ -30,7 +30,7 @@ needed.
 - **RGB** - OpenRGB aura channels driven by props
 
 Release artifacts only (installers + packages). No source code here -
-sources live in a private repository. Updates and packages are served
+sources live in the private c_command-src repository. Updates and packages are served
 to the app from this repo's GitHub releases.
 
 - **c_command_setup.exe** - installer (.NET 8 Desktop Runtime required)
