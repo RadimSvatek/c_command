@@ -23,6 +23,17 @@ needed.
     and the desktop icons (works on Windows 11 24H2 "raised desktop")
 - **SimHub telemetry** - racing sim data (speed, gear, laps, deltas,
   tyres, fuel) over WebSocket, plus a pitwall race-engineer window
+- **Pitwall (`c_pitwall`)** - a race-engineer window built from movable
+  cards: position tower and relative standings (multiclass colours),
+  live timing with sectors and delta-to-best, lap history, G-G circle,
+  track map, radar, tyres and brakes (temps, pressures, wear, compound),
+  fuel and strategy (consumption, laps left, fuel to add, pit window,
+  pit loss and rejoin prediction), engineer KPIs (pace, consistency,
+  warnings), electronics (ABS/TC levels, ERS/boost), session info and
+  an event feed. Le Mans Ultimate is supported including Virtual
+  Energy tracking (per-lap use, laps estimate, energy to add, stint-end
+  margin). Cards can be reordered by drag, hidden, flipped to settings
+  or moved between extra pitwall windows.
 - **Hardware monitoring** - sensors via LibreHardwareMonitor drivers,
   hardware info panels, OBD-II/KKL vehicle diagnostics
 - **Fan control** - motherboard fans via SuperIO/PawnIO with safety
