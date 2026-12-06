@@ -17,8 +17,9 @@ needed.
 - **SimHub telemetry** - racing sim data (speed, gear, laps, deltas,
   tyres, fuel) over WebSocket, plus a pitwall race-engineer window
 - **Hardware monitoring** - sensors via LibreHardwareMonitor drivers,
-  fan control with watchdog restore, hardware info panels, OBD-II/KKL
-  vehicle diagnostics
+  hardware info panels, OBD-II/KKL vehicle diagnostics
+- **Fan control** - motherboard fans via SuperIO/PawnIO with safety
+  watchdog restore (guardian recovers fan duty after a crash)
 - **Audio** - WASAPI loopback spectrum analyser (12 engines incl.
   Winamp-style, CAVA, RTA 1/3-octave, mel, peak-hold) and media info
 - **RGB** - OpenRGB aura channels driven by props
