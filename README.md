@@ -14,6 +14,11 @@ needed.
   click-through, dirty-region updates, vsync-rate ticks) or WebView2 -
   clocks, gauges, bars, audio spectrum, free-layout canvas with a
   drag-and-drop editor
+- **Three z-order modes** - the overlay can sit:
+  - **Always on top** - above all windows (classic HUD)
+  - **Always on bottom** - under all windows, over the desktop
+  - **Under icons** - a true live-wallpaper layer between the wallpaper
+    and the desktop icons (works on Windows 11 24H2 "raised desktop")
 - **SimHub telemetry** - racing sim data (speed, gear, laps, deltas,
   tyres, fuel) over WebSocket, plus a pitwall race-engineer window
 - **Hardware monitoring** - sensors via LibreHardwareMonitor drivers,
