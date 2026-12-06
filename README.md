@@ -4,6 +4,8 @@
 
 <video src="https://github.com/RadimSvatek/c_command/releases/download/v0.1/c_command_demo.mp4" controls muted playsinline width="720"></video>
 
+![Pitwall - race engineer window](img/pitwall.png)
+
 **c_command** is a modular overlay chassis for Windows - a small kernel
 plus independent packages (zip modules) that each add their own data
 sources, windows and features. Everything user-facing is a package:
