@@ -6,6 +6,8 @@
 
 ![Pitwall - race engineer window](img/pitwall.png)
 
+![Telemetry HUD in Assetto Corsa - position, lap, tyres, fuel, pedals](img/overlay-ac-ingame.jpg)
+
 **c_command** is a modular overlay chassis for Windows - a small kernel
 plus independent packages (zip modules) that each add their own data
 sources, windows and features. Everything user-facing is a package:
